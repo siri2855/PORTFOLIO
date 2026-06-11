@@ -1,0 +1,710 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SIRI KAMESHWAR | PORTFOLIO</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Newsreader:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--cream:#f8f5f0;
+--beige:#ebe2d5;
+--sage:#dfe5dc;
+--coffee:#6c584c;
+
+--text:#2b2927;
+--muted:#746d66;
+--border:#d8d0c7;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Manrope',sans-serif;
+background:var(--cream);
+color:var(--text);
+line-height:1.7;
+}
+
+h1,h2,h3{
+font-family:'Newsreader',serif;
+font-weight:500;
+letter-spacing:-.02em;
+}
+
+.container{
+width:min(1150px,90%);
+margin:auto;
+}
+
+section{
+padding:110px 0;
+}
+
+/* NAV */
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+z-index:999;
+backdrop-filter:blur(10px);
+background:rgba(248,245,240,.85);
+border-bottom:1px solid rgba(0,0,0,.05);
+}
+
+.nav-inner{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:1.2rem 0;
+}
+
+.logo{
+font-size:.9rem;
+font-weight:700;
+letter-spacing:.18em;
+text-transform:uppercase;
+}
+
+nav ul{
+display:flex;
+gap:2rem;
+list-style:none;
+}
+
+nav a{
+text-decoration:none;
+color:var(--muted);
+transition:.3s;
+}
+
+nav a:hover{
+color:var(--text);
+}
+
+/* HERO */
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+background:var(--cream);
+position:relative;
+overflow:hidden;
+}
+
+.hero::before{
+content:"";
+position:absolute;
+inset:0;
+background:
+linear-gradient(rgba(0,0,0,.03) 1px, transparent 1px),
+linear-gradient(90deg, rgba(0,0,0,.03) 1px, transparent 1px);
+background-size:50px 50px;
+opacity:.5;
+pointer-events:none;
+}
+
+.hero-grid{
+display:grid;
+grid-template-columns:1.2fr .8fr;
+gap:4rem;
+align-items:center;
+position:relative;
+z-index:2;
+}
+
+.hero h1{
+font-size:clamp(2.8rem,6vw,4.8rem);
+line-height:1;
+margin-bottom:1rem;
+}
+
+.hero-subtitle{
+font-size:1.15rem;
+font-weight:500;
+margin-bottom:1rem;
+}
+
+.hero p{
+max-width:550px;
+color:var(--muted);
+margin-bottom:2rem;
+}
+
+.hero-buttons{
+display:flex;
+gap:1rem;
+flex-wrap:wrap;
+}
+
+.btn{
+display:inline-block;
+padding:14px 24px;
+border-radius:999px;
+text-decoration:none;
+transition:.3s;
+font-weight:500;
+}
+
+.btn-primary{
+background:var(--coffee);
+color:white;
+}
+
+.btn-secondary{
+border:1px solid var(--border);
+color:var(--text);
+background:white;
+}
+
+.btn:hover{
+transform:translateY(-2px);
+}
+
+.hero-image{
+display:flex;
+justify-content:center;
+}
+
+.hero-image img{
+width:350px;
+height:450px;
+object-fit:cover;
+border-radius:24px;
+box-shadow:0 20px 40px rgba(0,0,0,.08);
+}
+
+/* TITLES */
+
+.section-title{
+font-size:3rem;
+margin-bottom:2rem;
+}
+
+/* PROJECTS */
+
+.projects{
+background:var(--cream);
+}
+
+.project-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+gap:1.5rem;
+}
+
+.project-card{
+background:white;
+border-radius:20px;
+overflow:hidden;
+border:1px solid var(--border);
+transition:.35s;
+text-decoration:none;
+color:inherit;
+}
+
+.project-card:hover{
+transform:translateY(-6px);
+box-shadow:0 20px 40px rgba(0,0,0,.08);
+}
+
+.project-image{
+    height:220px;
+    overflow:hidden;
+    background:#ddd;
+}
+
+.project-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.project-content{
+padding:2rem;
+}
+
+.project-content h3{
+margin-bottom:1rem;
+}
+
+.project-content p{
+color:var(--muted);
+margin-bottom:1rem;
+}
+
+.tags{
+display:flex;
+gap:.5rem;
+flex-wrap:wrap;
+margin-bottom:1.5rem;
+}
+
+.tag{
+padding:.4rem .8rem;
+border-radius:999px;
+background:#f4efe9;
+font-size:.8rem;
+}
+
+.project-links{
+display:flex;
+gap:.8rem;
+}
+
+.project-btn{
+padding:.7rem 1rem;
+border-radius:999px;
+text-decoration:none;
+font-size:.9rem;
+border:1px solid var(--border);
+color:var(--text);
+}
+
+.project-btn.primary{
+background:var(--coffee);
+color:white;
+border:none;
+}
+html
+/* SKILLS */
+
+.skills-section{
+background:var(--sage);
+}
+
+.skills-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:1.5rem;
+}
+
+.skill-card{
+background:rgba(255,255,255,.55);
+backdrop-filter:blur(6px);
+padding:1.75rem;
+border-radius:20px;
+}
+
+.skill-card h3{
+margin-bottom:.8rem;
+}
+
+.skill-card p{
+color:var(--muted);
+}
+
+/* CONTACT */
+
+.contact{
+background:var(--coffee);
+color:white;
+}
+
+.contact-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:2rem;
+margin-top:2rem;
+}
+
+.contact-card{
+background:rgba(255,255,255,.08);
+padding:1.5rem;
+border-radius:16px;
+}
+
+.contact-card h3{
+margin-bottom:.5rem;
+font-family:'Manrope';
+font-size:1rem;
+}
+
+.contact-card a{
+color:white;
+text-decoration:none;
+opacity:.9;
+}
+
+/* ABOUT */
+
+.about{
+background:var(--beige);
+}
+
+.about-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:1.5rem;
+}
+
+.card{
+background:rgba(255,255,255,.55);
+backdrop-filter:blur(8px);
+padding:2rem;
+border-radius:20px;
+}
+
+.card p{
+color:var(--muted);
+}
+
+/* FOOTER */
+
+footer{
+padding:2rem;
+text-align:center;
+background:var(--beige);
+color:var(--muted);
+}
+
+/* REVEAL */
+
+.reveal{
+opacity:0;
+transform:translateY(30px);
+transition:all .8s ease;
+}
+
+.reveal.active{
+opacity:1;
+transform:translateY(0);
+}
+
+/* MOBILE */
+
+@media(max-width:850px){
+
+.hero-grid,
+.about-grid{
+grid-template-columns:1fr;
+}
+
+.hero-image{
+order:-1;
+}
+
+.hero-image img{
+width:260px;
+height:320px;
+}
+
+nav ul{
+display:none;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="container nav-inner">
+
+<div class="logo"> DASHBOARD</div>
+
+<ul>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#contact">Contact</a></li>
+<li><a href="#about">About</a></li>
+</ul>
+
+</div>
+</nav>
+
+<section class="hero">
+
+<div class="container hero-grid">
+
+<div>
+
+<h1>Siri M. Kameshwar</h1>
+
+<div class="hero-subtitle">
+B.Sc. Computer Science Graduate
+
+<br>Full Stack Developer | Data Analyst<br>
+
+</div>
+
+<p>
+Passionate about building real-world web applications and
+exploring Data Science, Machine Learning, and Artificial Intelligence
+through hands-on projects, coursework, and hackathon experiences.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#projects" class="btn btn-primary">
+View Projects
+</a>
+
+<a href="resume.pdf" class="btn btn-secondary">
+Download Resume
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+<img src="images\1000055435.png" alt="Profile">
+</div>
+
+</div>
+
+</section>
+
+<section class="projects reveal" id="projects">
+
+<div class="container">
+
+<h2 class="section-title">Selected Work</h2>
+
+<div class="project-grid">
+
+<div class="project-card">
+
+<div class="project-image">
+    <img src="images\aurilia hp.png" alt="Project Screenshot">
+</div>
+
+<div class="project-content">
+
+<h3>Aurilia Jewels | E-commerce web application</h3>
+
+<p>
+Production-ready application featuring authentication,
+database integration, admin dashboard and deployment.
+</p>
+
+<div class="tags">
+<span class="tag">Next.js</span>
+<span class="tag">Supabase</span>
+<span class="tag">Vercel</span>
+</div>
+
+<div class="project-links">
+
+<a href="project1.html" class="project-btn primary">
+    Explore Project →
+</a>
+
+
+
+</div>
+
+</div>
+
+</div>
+
+<div class="project-card">
+
+<div class="project-image">
+    <img src="images\portfolio ss.png" alt="Project Screenshot">
+</div>
+
+<div class="project-content">
+
+<h3>Portfolio Website</h3>
+
+<p>
+Personal portfolio focused on clean design,
+smooth interactions and showcasing work.
+</p>
+
+<div class="tags">
+<span class="tag">HTML</span>
+<span class="tag">CSS</span>
+<span class="tag">JavaScript</span>
+</div>
+
+<div class="project-links">
+
+<a href="project2.html" class="project-btn primary">
+    Explore Project →
+</a>
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="skills-section reveal" id="skills">
+
+<div class="container">
+
+<h2 class="section-title">
+Tools & Technologies
+</h2>
+
+<div class="skills-grid">
+
+<div class="skill-card">
+<h3>Frontend</h3>
+<p>HTML, CSS, JavaScript, Responsive Design</p>
+</div>
+
+<div class="skill-card">
+<h3>Backend</h3>
+<p>Supabase, Authentication, SQL</p>
+</div>
+
+<div class="skill-card">
+<h3>Workflow</h3>
+<p>Git, GitHub, Documentation</p>
+</div>
+
+<div class="skill-card">
+<h3>Deployment</h3>
+<p>Vercel, Hosting, Production Releases</p>
+</div>
+
+<div class="skill-card">
+<h3>Data Science</h3>
+<p> Data Handling, Data Analysis, EDA, Data visualization , Power BI</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="contact reveal" id="contact">
+
+<div class="container">
+
+<h2 class="section-title">
+Let's Connect
+</h2>
+
+<div class="contact-grid">
+
+<div class="contact-card">
+<h3>Email</h3>
+<a href="mailto:siri280505@gmail.com">
+siri280505@gmail.com
+</a>
+</div>
+
+
+<div class="contact-card">
+    <h3>GitHub</h3>
+    <a href="https://github.com/siri2855" target="_blank">
+        github.com/siri2855
+    </a>
+</div>
+
+<div class="contact-card">
+    <h3>LinkedIn</h3>
+    <a href="https://www.linkedin.com/in/siri-kameshwar" target="_blank">
+        linkedin.com/in/siri-kameshwar
+    </a>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="about reveal" id="about">
+
+<div class="container">
+
+<h2 class="section-title">
+About Me
+</h2>
+
+<div class="about-grid">
+
+<div class="card">
+
+<h3>My Story</h3>
+
+<p>
+I believe technology is most powerful when it helps people. As a Computer Science student, I'm passionate about building practical digital solutions while continuously exploring new areas of technology, design, and innovation.
+
+Beyond academics, I've spent years developing communication and leadership skills through NSS volunteering, TEDx anchoring, public speaking, street plays, and cultural performances. These experiences taught me how to connect with people, work in diverse teams, and approach challenges with creativity and empathy.
+
+Today, I channel that same energy into software development—building projects, learning new technologies, and transforming ideas into real-world applications. My goal is to create meaningful solutions that combine technical excellence with human-centered thinking.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Current Focus</h3>
+
+<p>
+My current focus is on building impactful software projects, refining my full-stack development skills, and continuously expanding my knowledge through certification programs in Data Science and AI/ML. I believe learning is a lifelong process, and I actively seek opportunities to grow both technically and creatively.
+
+I'm also exploring ways to help small businesses, entrepreneurs, and couples bring their ideas online through customized websites that reflect their unique goals and personalities. Whether it's a professional business website or a personal digital space, I enjoy creating solutions that combine functionality, design, and real-world value.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 SIRI KAMESHWAR
+</footer>
+
+<script>
+
+const observer = new IntersectionObserver(entries=>{
+
+entries.forEach(entry=>{
+
+if(entry.isIntersecting){
+entry.target.classList.add("active");
+}
+
+});
+
+},{threshold:.15});
+
+document.querySelectorAll(".reveal").forEach(el=>{
+observer.observe(el);
+});
+
+</script>
+
+</body>
+</html>
+```
