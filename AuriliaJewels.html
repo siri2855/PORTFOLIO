@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aurilia Jewels | Case Study</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    line-height:1.7;
+    background:#f8f9fa;
+    color:#222;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+.hero{
+    background:#111;
+    color:white;
+    padding:80px 20px;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+.hero p{
+    max-width:700px;
+    margin:auto;
+}
+
+.btn-group{
+    margin-top:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 24px;
+    text-decoration:none;
+    border-radius:8px;
+    margin:10px;
+    font-weight:bold;
+}
+
+.primary{
+    background:#fff;
+    color:#111;
+}
+
+.secondary{
+    border:2px solid white;
+    color:white;
+}
+
+section{
+    padding:70px 0;
+}
+
+h2{
+    margin-bottom:20px;
+    font-size:2rem;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+
+}
+
+.grid img {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    background: #f5f5f5;
+}
+
+.placeholder{
+    height:250px;
+    border:2px dashed #bbb;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:10px;
+    background:#fafafa;
+    color:#666;
+}
+
+.video-placeholder{
+    height:400px;
+}
+
+.tech-stack{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.tech-stack span{
+    background:#111;
+    color:white;
+    padding:8px 15px;
+    border-radius:50px;
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+    background:#111;
+    color:white;
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+    <div class="container">
+
+        <h1>Aurilia Jewels</h1>
+
+        <p>
+            A full-stack jewelry storefront designed for Instagram-first businesses,
+            featuring product management, authentication, database integration,
+            admin controls and streamlined WhatsApp ordering.
+        </p>
+
+        <div class="btn-group">
+
+            <a href="https://aurilia-jewels.vercel.app/" target="_blank" class="btn primary">
+                Live Demo
+            </a>
+
+            <a href="https://github.com/siri2855/aurilia_jewels" target="_blank" class="btn secondary">
+                GitHub Repository
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <div class="container">
+
+        <h2>Project Overview</h2>
+
+        <div class="card">
+            <p>
+                Aurilia Jewels was created as a demonstration storefront for small jewelry
+                businesses transitioning from Instagram DMs to a more professional online
+                presence. The project focuses on elegant design, easy product browsing,
+                inventory management and direct WhatsApp-based ordering. The site includes
+                product listings, categories, featured collections and administrative tools
+                for managing products and content.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <div class="container">
+
+        <h2>Key Features</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <h3>User Authentication</h3>
+                <p>Secure login and access management.</p>
+            </div>
+
+            <div class="card">
+                <h3>Admin Dashboard</h3>
+                <p>Manage products, inventory and featured items.</p>
+            </div>
+
+            <div class="card">
+                <h3>Database Integration</h3>
+                <p>Persistent product and business data storage.</p>
+            </div>
+
+            <div class="card">
+                <h3>WhatsApp Ordering</h3>
+                <p>Simple customer conversion without a complex checkout.</p>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <div class="container">
+
+        <h2>Technology Stack</h2>
+
+        <div class="tech-stack">
+            <span>JavaScript</span>
+            <span>Next.js</span>
+            <span>pnpm</span>
+            <span>Git</span>
+            <span>Vercel</span>
+            <span>Supabase</span>
+            <span>Tailwind</span>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <div class="container">
+
+        <h2>Project Screenshots</h2>
+
+        <div class="grid">
+
+            <img src="images\aurilia hp.png" alt="Homepage Screenshot">
+
+            <img src="images\moonlit ring ss.png" alt="Product Listing Screenshot">
+
+            <img src="images\moonlit details.png" alt="Product Details Screenshot">
+
+            <img src="images\admin panal.png" alt="Admin Dashboard Screenshot">
+
+        </div>
+
+    </div>
+</section>
+
+
+
+<section>
+    <div class="container">
+
+        <h2>Challenges & Learnings</h2>
+
+        <div class="card">
+            <p>
+                One of the biggest challenges while building this web application was 
+                setting up the development environment. I initially faced persistent issues 
+                with npm, spending several hours troubleshooting before deciding to migrate 
+                the project to pnpm, which required reconfiguring dependencies but resulted 
+                in a more stable workflow. I also refined the UI through multiple iterations,
+                 adjusting layouts, images, and styling to achieve the desired look and feel. 
+                 The project followed a modular architecture with secure authentication and 
+                 a well-structured database design. Overall, this experience strengthened my 
+                 debugging, deployment, and problem-solving skills while highlighting the 
+                 importance of adaptability during development.
+
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <div class="container">
+
+        <h2>Case Study PDF</h2>
+
+        <div class="card">
+
+            <p>
+                Download the detailed project report and documentation.
+            </p>
+
+            <br>
+
+            <a href="Case_Study_Instagram_Business_Web_App.pdf" class="btn primary">
+                Download PDF
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>Built by Siri Kameshwar</p>
+</footer>
+
+</body>
+</html>
